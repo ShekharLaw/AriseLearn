@@ -2,7 +2,7 @@
   "name": "Arise",
   "short_name": "Arise",
   "description": "Offline-first flashcards with spaced repetition",
-  "start_url": "./index.html",
+  "start_url": "https://shekharlaw.github.io/AriseLearn",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
