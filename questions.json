@@ -1,0 +1,32 @@
+{
+  "app": "Arise",
+  "subjects": [
+    {
+      "name": "Biology",
+      "questions": [
+        { "q": "Which organelle is called the powerhouse of the cell?", "a": "Mitochondria", "explanation": "Mitochondria produce most of the cell's ATP through cellular respiration.\n\nThey have their own DNA and double membrane, which supports the endosymbiotic theory: they were once free-living bacteria engulfed by an ancestral cell." },
+        { "q": "What is the function of ribosomes?", "a": "Protein synthesis", "explanation": "Ribosomes read mRNA and assemble amino acids into proteins.\n\nThey are found free in the cytoplasm or attached to the rough endoplasmic reticulum." },
+        { "q": "What pigment captures light in photosynthesis?", "a": "Chlorophyll", "explanation": "Chlorophyll sits in the thylakoid membranes of chloroplasts. It absorbs mostly red and blue light and reflects green, which is why leaves look green." },
+        { "q": "Which molecule carries genetic information from DNA to ribosomes?", "a": "mRNA (messenger RNA)", "explanation": "Transcription copies a gene from DNA into mRNA in the nucleus. The mRNA then travels to ribosomes where translation builds the protein." }
+      ]
+    },
+    {
+      "name": "Physics",
+      "questions": [
+        { "q": "State Newton's second law of motion.", "a": "F = m × a", "explanation": "The net force on an object equals its mass times its acceleration.\n\nFor a constant mass, a larger force gives a larger acceleration, and a heavier object accelerates less under the same force." },
+        { "q": "What is the SI unit of energy?", "a": "Joule (J)", "explanation": "One joule is the work done when a force of one newton moves an object one metre. 1 J = 1 kg·m²/s²." },
+        { "q": "What is the speed of light in vacuum?", "a": "About 3 × 10^8 m/s", "explanation": "Exactly 299,792,458 m/s. It is the upper speed limit for information and matter in special relativity." },
+        { "q": "What does Ohm's law state?", "a": "V = I × R", "explanation": "Voltage across a conductor equals current times resistance, for conductors at constant temperature.\n\nDoubling the voltage doubles the current when resistance stays the same." }
+      ]
+    },
+    {
+      "name": "Computer Science",
+      "questions": [
+        { "q": "What is the time complexity of binary search?", "a": "O(log n)", "explanation": "Each step halves the search range, so at most about log2(n) comparisons are needed.\n\nThe list must already be sorted for binary search to work." },
+        { "q": "What does HTTP stand for?", "a": "HyperText Transfer Protocol", "explanation": "HTTP is the request and response protocol used by browsers and servers. HTTPS adds TLS encryption on top of it." },
+        { "q": "Which data structure uses LIFO order?", "a": "Stack", "explanation": "Last In, First Out. Push adds on top, pop removes from top. Used for function calls, undo history and expression parsing." },
+        { "q": "What is a primary key in a database?", "a": "A column that uniquely identifies each row", "explanation": "A primary key must be unique and not null. Other tables reference it with foreign keys to build relationships." }
+      ]
+    }
+  ]
+}

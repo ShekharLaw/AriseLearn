@@ -1,0 +1,12 @@
+{
+  "name": "Arise spaced repetition rules",
+  "intervalsMinutes": [10, 1440, 4320, 10080, 20160, 43200],
+  "lapseDelayMinutes": 1,
+  "easeStart": 2.5,
+  "easeMin": 1.3,
+  "easeMax": 3,
+  "easeGain": 0.05,
+  "easeLoss": 0.25,
+  "maxIntervalMinutes": 129600,
+  "masteredStep": 4
+}

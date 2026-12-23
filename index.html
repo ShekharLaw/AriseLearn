@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7c3aed">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<title>Arise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="back" class="ib" hidden aria-label="Back">‹</button>
+  <h1 id="title">Arise</h1>
+  <span class="sp"></span><button id="theme" class="ib" aria-label="Toggle dark and light mode">☾</button>
+  <button id="gear" class="ib" aria-label="Settings">⚙</button>
+</header>
+<main>
+  <section id="home" class="view"><div id="grid"></div></section>
+
+  <section id="pick" class="view" hidden></section>
+
+  <section id="study" class="view" hidden>
+    <div id="stats"></div>
+    <div id="stage">
+      <div id="card"><div class="inner">
+        <div class="face front"><p id="qtext"></p><small>Double-tap to flip. Swipe right if you know it, left if not.</small></div>
+        <div class="face back"><p id="atext"></p><small>Swipe up for the full explanation</small></div>
+      </div></div>
+    </div>
+    <div id="quiz" hidden></div>
+    <div id="done" hidden></div>
+  </section>
+
+  <section id="settings" class="view" hidden>
+    <h2>Theme color</h2>
+    <div id="swatches"></div>
+
+    <h2>Subjects and subheadings</h2>
+    <input id="newSubj" placeholder="New subject name">
+    <button id="addS" class="btn">Add subject</button>
+    <select id="subjSel" aria-label="Subject"></select>
+    <div id="subList"></div>
+    <input id="newSub" placeholder="New subheading (optional)">
+    <button id="addSub" class="btn alt">Add subheading</button>
+
+    <h2>Add a question to this subject</h2>
+    <select id="shSel" aria-label="Subheading"></select>
+    <select id="type" aria-label="Question type">
+      <option value="qa">Question and answer (flashcard)</option>
+      <option value="mcq">Multiple choice</option>
+      <option value="fill">Fill in the blank</option>
+      <option value="tf">True or false</option>
+      <option value="match">Match the pairs</option>
+    </select>
+    <div id="fields"></div>
+    <textarea id="fe" rows="4" placeholder="Detailed explanation"></textarea>
+    <button id="addQ" class="btn">Save question</button>
+
+    <h2>Daily study alert</h2>
+    <input id="time" type="time" aria-label="Alert time">
+    <button id="setA" class="btn">Turn on alert</button>
+    <button id="offA" class="btn alt">Turn off alert</button>
+
+    <h2>Download one subject as a tree</h2>
+    <button id="expTree" class="btn alt">Download selected subject (.txt)</button>
+
+    <h2>Import</h2>
+    <div class="cols">
+      <label class="btn alt">Import JSON file<input id="file" type="file" accept=".json,application/json" hidden></label>
+      <button id="tpl" class="btn alt">Download import format</button>
+    </div>
+
+    <h2>Download to phone</h2>
+    <button id="expAll" class="btn alt">Download everything (questions + progress)</button>
+    <button id="expQ" class="btn alt">Download questions only</button>
+
+    <h2>Reset</h2>
+    <button id="resetP" class="btn danger">Reset progress</button>
+    <button id="wipe" class="btn danger">Delete all data</button>
+  </section>
+</main>
+
+<nav><button id="homeTab" class="on">Arise</button></nav>
+
+<p id="msg" role="status"></p>
+<div id="scrim"></div>
+<div id="sheet" aria-hidden="true">
+  <div class="sbar"><b>Explanation</b><button id="closeSheet" class="ib" aria-label="Close explanation">✕</button></div>
+  <div id="etext"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
